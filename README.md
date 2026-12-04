@@ -52,14 +52,12 @@ Rows after the first row are treated as data; the first row is skipped as a head
 - Preserve the spreadsheet column order or update the row mapping and this documentation together if the schema changes.
 - Keep month grouping consistent between the event list and chart aggregation.
 - The dashboard is configured around 2026 data in its page labels, chart title, and default sheet range. Update all of these together when adding another reporting year.
-- `getGoogleSheet` currently logs retrieval errors and returns `null`; callers should account for unavailable sheet data when improving loading and error states.
 
 ## Growing the project
 
-- When adding a feature, keep route-level composition in `app/`, reusable presentation in `components/`, and server-side integrations or data access in `src/`.
-- Add shared UI primitives under `components/ui/` when they are reused.
 - Archive previous years of networking.
 - Adding an AI component to alert others of event locations and times when viewing the dashboard.
+- Make the dashboard shareable with a follow button option to view the networking events of friends.
 
 ## Future improvements
 
